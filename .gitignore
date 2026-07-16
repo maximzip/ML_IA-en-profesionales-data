@@ -216,3 +216,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datos pesados
+*.csv
+*.xlsx
+*.parquet
+src/data/
+
+# Entornos y caché
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+venv/
